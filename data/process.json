@@ -1,0 +1,21 @@
+{
+  "section_title": "Simple Process.",
+  "section_subtitle": "Powerful Results.",
+  "steps": [
+    {
+      "number": "01",
+      "title": "Discovery",
+      "description": "We analyze your client's website, competitors, and goals to build a custom roadmap."
+    },
+    {
+      "number": "02",
+      "title": "Execution",
+      "description": "Our team handles everything—content, links, technical fixes—while you take the credit."
+    },
+    {
+      "number": "03",
+      "title": "Scale",
+      "description": "Receive white-label reports showing growth, then identify new opportunities to scale."
+    }
+  ]
+}

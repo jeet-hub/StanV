@@ -1,0 +1,39 @@
+[
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "Managed Campaigns",
+    "desc": "Complete hands-off SEO management.",
+    "url": "#"
+  },
+  {
+    "icon": "fa-solid fa-link",
+    "title": "Link Building",
+    "desc": "High DR backlinks from real sites.",
+    "url": "#"
+
+  },
+  {
+    "icon": "fa-solid fa-pen-nib",
+    "title": "Content Engine",
+    "desc": "SEO optimized articles by experts.",
+    "url": "#"
+  },
+  {
+    "icon": "fa-solid fa-location-dot",
+    "title": "Local Presence",
+    "desc": "GMB optimization and citations.",
+    "url": "#"
+  },
+  {
+    "icon": "fa-solid fa-screwdriver-wrench",
+    "title": "Technical Audits",
+    "desc": "Fix indexation and core issues.",
+    "url": "#"
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "White-Label Dashboards",
+    "desc": "Live reporting for clients.",
+    "url": "#"
+  }
+]

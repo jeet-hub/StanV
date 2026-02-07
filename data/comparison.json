@@ -1,0 +1,34 @@
+{
+  "title": "Why Agencies Switch to Us",
+  "columns": [
+    "STAN VENTURES",
+    "FATJOE"
+  ],
+  "features": [
+    {
+      "label": "White-Label Dashboard",
+      "stan": true,
+      "fatjoe": false
+    },
+    {
+      "label": "Dedicated Account Manager",
+      "stan": true,
+      "fatjoe": false
+    },
+    {
+      "label": "No Contract Lock-in",
+      "stan": true,
+      "fatjoe": false
+    },
+    {
+      "label": "Native English Writers",
+      "stan": true,
+      "fatjoe": false
+    },
+    {
+      "label": "Link Guarantee Policy",
+      "stan": true,
+      "fatjoe": false
+    }
+  ]
+}

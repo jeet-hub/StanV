@@ -1,0 +1,30 @@
+{
+  "sectionTitle": "Proven Results",
+  "sectionSubtitle": "Data-backed case studies from our partner agencies.",
+  "cases": [
+    {
+      
+      "title": "E-commerce Scale",
+      "description": "From $50k to $240k Monthly Revenue",
+      "metric": "240%",
+      "metricLabel": "Revenue Growth",
+      "image": "assets/images/p1.png"
+    },
+    {
+      
+      "title": "SaaS Domination",
+      "description": "Ranking #1 for high-intent keywords",
+      "metric": "850%",
+      "metricLabel": "Organic Users",
+      "image": "assets/images/p2.png"
+    },
+    {
+     
+      "title": "Local Enterprise",
+      "description": "Expanding footprint across 50 states",
+      "metric": "125%",
+      "metricLabel": "Lead Volume",
+      "image": "assets/images/p3.png"
+    }
+  ]
+}
